@@ -1,0 +1,10 @@
+{
+  "name": "or-developing-plugin",
+  "version": "0.1.0",
+  "description": "TODO: Describe what this plugin does",
+  "author": {
+    "name": "zzp"
+  },
+  "license": "MIT",
+  "keywords": []
+}
